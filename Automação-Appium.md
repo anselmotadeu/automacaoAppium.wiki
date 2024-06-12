@@ -76,18 +76,37 @@ O Appium Inspector é uma ferramenta para inspecionar elementos em aplicativos m
 ## Instalação e Uso
 Para usar o Appium Inspector, siga estes passos:
 
-1. Baixe e instale o Appium Desktop a partir do [link oficial](https://github.com/appium/appium-inspector/releases){:target="_blank"}
-2. Inicie o Appium Server.
-3. Abra o Appium Inspector.
-4. Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).
+1. Baixe e instale o Appium Inspector a partir do [link oficial](https://github.com/appium/appium-inspector/releases)
+2. Abra o Appium Inspector.
+3. Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).
+4. Configure o Appium Inspector para receber seu app Android/iOS.
 5. Carregue o aplicativo e comece a inspecionar os elementos.
 
 **Passo a Passo para configuração do Appium Inspector**
 
 Após instalação do Appium Inspector, precisamos configurá-lo da seguinte forma:
 
+Script Android:
+```json
+{
+  "platformName": "Android",
+  "platformVersion": "13",
+  "deviceName": "Master_Bank",
+  "app": "/Users/anselmo.filho/Documents/testeMobile/app/ToDo.apk",
+  "automationName": "UiAutomator2"
+}
+```
 
-
+Script iOS:
+```json
+{
+ "platformName": "iOS",
+ "platformVersion": "16.4",
+ "deviceName": "iPhone 14 Pro Max",
+ "app": "/Users/anselmo.filho/Documents/testeMobile/app/ToDo.ipa",
+ "automationName": "XCUITest"
+}
+```
 
 Descrição do passo 1
 

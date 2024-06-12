@@ -36,53 +36,51 @@ As principais dependências utilizadas neste projeto são:
 
 ### Instalando as Dependências
 
-Appium - `npm install appium@^1.22.3`
+**Appium** - `npm install appium@^1.22.3`
 
-Babel - `npm install babel@^6.23.0`
+**Babel** - `npm install babel@^6.23.0`
 
-Chai - `npm install chai@^4.3.7`
+**Chai** - `npm install chai@^4.3.7`
 
-Mocha - `npm install mocha@^10.2.0`
+**Mocha** - `npm install mocha@^10.2.0`
 
-wd - `npm install wd@^1.14.0`
+**wd** - `npm install wd@^1.14.0`
 
-WebdriverIO - `npm install webdriverio@^7.9.0`
+**WebdriverIO** - `npm install webdriverio@^7.9.0`
 
-ESLint e Plugins
+### ESLint e Plugins
 
-npm install eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0
+`npm install eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0`
 
-Prettier
+**Prettier** - `npm install prettier@^3.3.1`
 
-npm install prettier@^3.3.1
-Instalando todas as Dependências de uma vez
+### Instalando todas as Dependências de uma vez
 
-npm install appium@^1.22.3 babel@^6.23.0 chai@^4.3.7 mocha@^10.2.0 wd@^1.14.0 webdriverio@^7.9.0 eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0 prettier@^3.3.1 --save-dev
+`npm install appium@^1.22.3 babel@^6.23.0 chai@^4.3.7 mocha@^10.2.0 wd@^1.14.0 webdriverio@^7.9.0 eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0 prettier@^3.3.1 --save-dev`
 
-Appium Doctor
+### Appium Doctor
 O Appium Doctor é uma ferramenta para verificar se seu ambiente está configurado corretamente para usar o Appium.
 
-Instalação
+**Instalação**
 
-npm install -g appium-doctor
-Uso
+`npm install -g appium-doctor`
+
 Para verificar seu ambiente, execute:
 
-
-appium-doctor
+`npx appium-doctor`
 Ele fornecerá um relatório detalhado sobre o status das suas configurações.
 
-Appium Inspector
+## Appium Inspector
 O Appium Inspector é uma ferramenta para inspecionar elementos em aplicativos móveis e obter seus identificadores únicos.
 
-Instalação e Uso
+## Instalação e Uso
 Para usar o Appium Inspector, siga estes passos:
 
-Baixe e instale o Appium Desktop a partir do site oficial.
-Inicie o Appium Server.
-Abra o Appium Inspector.
-Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).
-Carregue o aplicativo e comece a inspecionar os elementos.
+1. Baixe e instale o Appium Desktop a partir do site oficial.
+2. Inicie o Appium Server.
+3. Abra o Appium Inspector.
+4. Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).
+5. Carregue o aplicativo e comece a inspecionar os elementos.
 Passo a Passo com Imagens
 Aqui você pode adicionar capturas de tela e descrições passo a passo para ajudar a entender como configurar e usar o Appium Inspector.
 

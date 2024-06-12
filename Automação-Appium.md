@@ -76,13 +76,17 @@ O Appium Inspector é uma ferramenta para inspecionar elementos em aplicativos m
 ## Instalação e Uso
 Para usar o Appium Inspector, siga estes passos:
 
-1. Baixe e instale o Appium Desktop a partir do site oficial.
+1. Baixe e instale o Appium Desktop a partir do <a href="https://github.com/appium/appium-inspector/releases" target="_blank">link oficial</a>.
 2. Inicie o Appium Server.
 3. Abra o Appium Inspector.
 4. Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).
 5. Carregue o aplicativo e comece a inspecionar os elementos.
-Passo a Passo com Imagens
-Aqui você pode adicionar capturas de tela e descrições passo a passo para ajudar a entender como configurar e usar o Appium Inspector.
+
+**Passo a Passo para configuração do Appium Inspector**
+
+Após instalação do Appium Inspector, precisamos configurá-lo da seguinte forma:
+
+
 
 
 Descrição do passo 1
@@ -90,16 +94,6 @@ Descrição do passo 1
 
 Descrição do passo 2
 
-Conclusão
+**Conclusão**
+
 Esta documentação fornece uma visão geral do projeto de automação mobile, incluindo dependências, instalação, uso do Appium Doctor e Appium Inspector. Sinta-se à vontade para contribuir e melhorar este projeto!
-
-### Como Adicionar Imagens
-
-- **Suba as imagens** para o repositório no GitHub, de preferência em uma pasta específica como `images`.
-- **Atualize os caminhos das imagens** no README.md para refletir os caminhos corretos no repositório.
-
-### Tabela de Conteúdos
-
-O GitHub gera automaticamente uma tabela de conteúdos para títulos de nível 1 e 2. Portanto, apenas estruturar corretamente os títulos no README.md já deve permitir a navegação pelos tópicos.
-
-Se precisar de mais ajustes ou tiver outras dúvidas, estou à disposição!

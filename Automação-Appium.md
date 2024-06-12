@@ -76,7 +76,7 @@ O Appium Inspector é uma ferramenta para inspecionar elementos em aplicativos m
 ## Instalação e Uso
 Para usar o Appium Inspector, siga estes passos:
 
-1. Baixe e instale o Appium Desktop a partir do <a href="https://github.com/appium/appium-inspector/releases" target="_blank">link oficial</a>.
+1. Baixe e instale o Appium Desktop a partir do <a href="https://github.com/appium/appium-inspector/releases" target="_blank" rel="noopener noreferrer">link oficial</a>
 2. Inicie o Appium Server.
 3. Abra o Appium Inspector.
 4. Conecte ao servidor Appium (geralmente em http://127.0.0.1:4723/).

@@ -108,10 +108,23 @@ Script iOS:
 }
 ```
 
-Descrição do passo 1
+### Explicação do script:
 
+- **platformName** - Nome do dispositivo que está utilizando (android/iOS).
+- **platformVersion** - Versão do android/iOS que está utilizando.
+- **deviceName** - Nome do dispositivo (no caso de android é o nome que escolheu quando criou o device e no iOS já vem pronto, algo como iPhone 14 Pro Max e semelhante.
+- **app** - Aqui, você colocará o caminho do seu aplicativo (arquivo).
+- **automationName** - Aqui, você escolherá o tipo de automação que fará, então se for android utilizamos (UiAutomator2) e iOS utilizamos (XCUITest)
 
-Descrição do passo 2
+Appium Inspector - Android
+<img width="1101" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/c3e59527-7436-405e-aed9-cd8aee286039">
+
+Appium Inspector - iOS
+<img width="1100" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/8089c430-10f8-4b7d-abed-7dc2e2c61cf6">
+
+## Iniciando o servidor do Appium
+
+<img width="568" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/277c3241-964e-4832-9ac6-d4530d4ffa48">
 
 **Conclusão**
 

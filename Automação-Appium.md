@@ -1,6 +1,6 @@
 # Projeto de Automação Mobile
 
-![Logo do Projeto](path/to/logo.png)
+<IMG  src="https://upload.wikimedia.org/wikipedia/pt/8/80/Banco_Master_Logo.png"  alt="Ficheiro:Banco Master Logo.png – Wikipédia, a enciclopédia livre"/>
 
 ## Tabela de Conteúdos
 

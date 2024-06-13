@@ -86,7 +86,7 @@ Para usar o Appium Inspector, siga estes passos:
 
 Após instalação do Appium Inspector, precisamos configurá-lo da seguinte forma:
 
-Script Android:
+### Script Android:
 ```json
 {
   "platformName": "Android",
@@ -97,7 +97,7 @@ Script Android:
 }
 ```
 
-Script iOS:
+### Script iOS:
 ```json
 {
  "platformName": "iOS",
@@ -116,16 +116,16 @@ Script iOS:
 - **app** - Aqui, você colocará o caminho do seu aplicativo (arquivo).
 - **automationName** - Aqui, você escolherá o tipo de automação que fará, então se for android utilizamos (UiAutomator2) e iOS utilizamos (XCUITest)
 
-Appium Inspector - Android
+### Appium Inspector - Android
 <img width="1101" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/c3e59527-7436-405e-aed9-cd8aee286039">
 
-Appium Inspector - iOS
+### Appium Inspector - iOS
 <img width="1100" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/8089c430-10f8-4b7d-abed-7dc2e2c61cf6">
 
 ## Iniciando o servidor do Appium
 
 <img width="568" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/277c3241-964e-4832-9ac6-d4530d4ffa48">
 
-**Conclusão**
+### Conclusão
 
 Esta documentação fornece uma visão geral do projeto de automação mobile, incluindo dependências, instalação, uso do Appium Doctor e Appium Inspector. Sinta-se à vontade para contribuir e melhorar este projeto!

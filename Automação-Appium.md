@@ -122,6 +122,21 @@ Após instalação do Appium Inspector, precisamos configurá-lo da seguinte for
 ### Appium Inspector - iOS
 <img width="1100" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/8089c430-10f8-4b7d-abed-7dc2e2c61cf6">
 
+## Inspencionando elemento com Appium Inspector
+
+<img width="1257" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/f5913289-550e-408a-9d8f-b9e385fa4f71">
+
+### Qual identificador utilizar?
+
+>  Primeiro ponto, devemos selecionar o elemento a qual queremos inspecionar. [item 1]
+
+- **id** - É o mais indicado a utilizar, pois absolutamente nenhum outro item será igual ao ID do elemento. [item 2]
+- **xpath** - É o menos indicado para utilização, pois além de ser um dado enorme, não é uma boa prática. [item 3]
+- **class** - É um bom indicador para uso, caso não tenhamos um ID válido. [item 4]
+- **text** - É um bom indicador para isso, caso não tenhamos um ID e uma class válida. [item 5]
+
+**Obs: Só utilize o xpath como indicador de elemento se não houver indicadores válidos**
+
 ## Iniciando o servidor do Appium
 
 <img width="568" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/277c3241-964e-4832-9ac6-d4530d4ffa48">

@@ -6,10 +6,22 @@
 
 - [Sobre o Projeto](#sobre-o-projeto)
 - [Dependências](#dependências)
-- [Instalação](#instalação)
+- [Clone o repositório](#clone-o-repositório)
+  - [Instalando as Dependências](#instalando-as-dependências)
 - [Appium Doctor](#appium-doctor)
 - [Appium Inspector](#appium-inspector)
-- [Passo a Passo com Imagens](#passo-a-passo-com-imagens)
+  - [Instalação e Uso](#instalação-e-uso)
+  - [Script Android](#script-android)
+  - [Script iOS](#script-ios)
+  - [Appium Inspector - Android](#appium-inspector---android)
+  - [Appium Inspector - iOS](#appium-inspector---ios)
+  - [Inspencionando elemento com Appium Inspector](#inspencionando-elemento-com-appium-inspector)
+  - [Qual identificador utilizar?](#qual-identificador-utilizar)
+- [Iniciando o servidor do Appium](#iniciando-o-servidor-do-appium)
+- [Configurações de boas práticas Eslint](#configurações-de-boas-práticas-eslint)
+- [Exemplo de configuração estrutural do Appium](#exemplo-de-configuração-estrutural-do-appium)
+- [Exemplo de código de teste em Javascript](#exemplo-de-código-de-teste-em-javascript)
+- [Conclusão](#conclusão)
 
 ## Sobre o Projeto
 
@@ -32,43 +44,34 @@ As principais dependências utilizadas neste projeto são:
 - **eslint-plugin-prettier**: Integração do Prettier com o ESLint.
 - **globals**: Lista de variáveis globais reconhecidas pelo ESLint.
 
-## Instalação
+## Clone o repositório
+
+Para clonar o repositório na sua máquina siga os seguintes passos:
+
+É uma boa prática armazenar o projeto na sua pasta de Documentos, pois ela é de fácil acesso, para isso digite o comando:
+`cd Documents` no seu terminal.
+
+Após acessar sua pasta de Documentos, digite o comando:
+`git clone caminhoDoSeuRepositorio`
+
+Após seguir os passos acima, o projeto terá sido clonado em sua máquina.
 
 ### Instalando as Dependências
 
-**Appium** - `npm install appium@^1.22.3`
-
-**Babel** - `npm install babel@^6.23.0`
-
-**Chai** - `npm install chai@^4.3.7`
-
-**Mocha** - `npm install mocha@^10.2.0`
-
-**wd** - `npm install wd@^1.14.0`
-
-**WebdriverIO** - `npm install webdriverio@^7.9.0`
-
-### ESLint e Plugins
-
-`npm install eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0`
-
-**Prettier** - `npm install prettier@^3.3.1`
-
-### Instalando todas as Dependências de uma vez
-
-`npm install appium@^1.22.3 babel@^6.23.0 chai@^4.3.7 mocha@^10.2.0 wd@^1.14.0 webdriverio@^7.9.0 eslint@^8.57.0 eslint-config-airbnb-base@^15.0.0 eslint-plugin-import@^2.25.2 eslint-plugin-prettier@^5.1.3 eslint-config-prettier@^9.1.0 globals@^15.4.0 prettier@^3.3.1 --save-dev`
+Digite o comando `npm install` para instalar todas as dependências do projeto.
 
 ### Appium Doctor
-O Appium Doctor é uma ferramenta para verificar se seu ambiente está configurado corretamente para usar o Appium.
+O Appium Doctor é uma ferramenta para verificar se seu ambiente está configurado corretamente para usar o Appium. Para instalar, utilize o comando `npm install -g appium-doctor`.
 
-**Instalação**
+Para verificar seu ambiente, execute o comando `npx appium-doctor`.
 
-`npm install -g appium-doctor`
+> Ele fornecerá um relatório detalhado sobre o status das suas configurações.
 
-Para verificar seu ambiente, execute:
+Demonstração da execução do Appium Doctor:
 
-`npx appium-doctor`
-Ele fornecerá um relatório detalhado sobre o status das suas configurações.
+<img width="1431" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/15aab253-13e9-4bbf-b99b-2805c1afab28">
+
+> Se as variáveis de ambiente ****ANDROID**** e ****JAVA_HOME**** não estiverem configuradas, o appium não estará completo para rodar os testes, então precisa configurar. Se houver um "x" nas variáveis, conforme na imagem acima, então significa que as variáveis não estão configuradas.
 
 ## Appium Inspector
 O Appium Inspector é uma ferramenta para inspecionar elementos em aplicativos móveis e obter seus identificadores únicos.
@@ -128,7 +131,7 @@ Após instalação do Appium Inspector, precisamos configurá-lo da seguinte for
 
 ### Qual identificador utilizar?
 
->  Primeiro ponto, devemos selecionar o elemento a qual queremos inspecionar. [item 1]
+> Primeiro ponto, devemos selecionar o elemento a qual queremos inspecionar. [item 1]
 
 - **id** - É o mais indicado a utilizar, pois absolutamente nenhum outro item será igual ao ID do elemento. [item 2]
 - **xpath** - É o menos indicado para utilização, pois além de ser um dado enorme, não é uma boa prática. [item 3]
@@ -137,9 +140,70 @@ Após instalação do Appium Inspector, precisamos configurá-lo da seguinte for
 
 **Obs: Só utilize o xpath como indicador de elemento se não houver indicadores válidos**
 
+> Para conseguir utilizar o Appium Inspector, primeiro, o servidor do Appium deve estar iniciado, conforme orientações nos passos a seguir.
+
 ## Iniciando o servidor do Appium
 
+Digite o comando `npx appium`
+
 <img width="568" alt="image" src="https://github.com/anselmotadeu/automacaoAppium/assets/30710174/277c3241-964e-4832-9ac6-d4530d4ffa48">
+
+## Configurações de boas práticas Eslint
+
+- No arquivo `package.json` existe um comando `lint` que serve para verificarmos se estamos violando alguma má prática.
+- As configurações do `Eslint` estão no arquivo `.eslintrc.json`.
+- Utilizamos o `prettier` para indentarmos o código.
+
+## Exemplo de configuração estrutural do Appium
+
+```javascript
+const assert = require("assert");
+const wd = require("wd");
+
+const androidOptions = {
+  platformName: "Android",
+  deviceName: "Master_Bank",
+  app: "/Users/anselmo.filho/Documents/testeMobile/app/app-credcesta-qa 7.apk",
+  automationName: "UiAutomator2",
+  dontStopAppOnReset: true,
+};
+
+const driver = wd.promiseChainRemote({
+  hostname: "127.0.0.1",
+  port: 4723,
+  path: "/wd/hub",
+});
+```
+
+## Exemplo de código de teste em Javascript
+
+```javascript
+
+describe("Add Task", function () {
+  this.timeout(60000);
+
+  before(async function () {
+    await driver.init(androidOptions);
+  });
+
+  after(async function () {
+    await driver.quit();
+  });
+
+  it("Validação dos elementos da página inicial", async () => {
+
+      const allowButton = await driver.waitForElementById('br.com.credcesta.qa:id/button_progress', 10000);
+      await allowButton.click();
+      console.log('Botão "Permitir" clicado com sucesso.');
+
+      const allowButton2 = await driver.waitForElementById('com.android.permissioncontroller:id/permission_allow_foreground_only_button', 10000);
+      await allowButton2.click();
+      console.log('Botão "While using the app" clicado com sucesso.');
+
+      await sleep(6000);
+  });
+});
+```
 
 ### Conclusão
 
